@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Ayushi Sharma 👋
 
-<!--
-**ayushar15/ayushar15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT Service Management & Data Analytics** | M.S. Business Analytics & Information Management, University of Delaware (Jan 2027)
 
-Here are some ideas to get you started:
+I've spent 6+ years across Europe, Asia and North America in IT service management, reporting automation and analytics, at JPMorgan Chase, DB Schenker and IBM. I like turning messy operational data into dashboards, and manual processes into automated workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 What I work with
+- **Service management:** ServiceNow, ITIL, CMDB, SLA/KPI tracking, change & vendor management
+- **Analytics & BI:** Power BI, Alteryx
+- **Automation:** Power Automate, Power Apps, Blue Prism RPA
+- **AI:** LLM-based text tagging, Copilot, AI agents
+
+### 📈 Highlights from my work
+- Cut service desk call volume by 40% with a Blue Prism RPA solution (IBM)
+- Improved SLA performance by 15% and CMDB data reliability by 25% (DB Schenker)
+- Replaced manual reporting steps with Alteryx workflows (JPMorgan Chase)
+
+### 🚧 Currently building
+An end-to-end IT service desk on the Microsoft Power Platform: a **Power Apps** ticketing app, **Power Automate** SLA escalation flows, and a **Power BI** service analytics dashboard.
+
+### 📂 Projects
+- [ProgressPair](https://github.com/ayushar15/ProgressPair-mentorshipapp): a shared workspace where mentorship is measured by growth, not meetings (TypeScript)
