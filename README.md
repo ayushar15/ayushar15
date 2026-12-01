@@ -19,4 +19,5 @@ I've spent 6+ years across Europe, Asia and North America in IT service manageme
 An end-to-end IT service desk on the Microsoft Power Platform: a **Power Apps** ticketing app, **Power Automate** SLA escalation flows, and a **Power BI** service analytics dashboard.
 
 ### 📂 Projects
+- [Financial Transactions Analytics](https://github.com/ayushar15/financial-transactions-powerbi): Power BI report on 1.05M card transactions covering spending, credit risk, merchant categories and transaction failures (DAX, Power Query)
 - [ProgressPair](https://github.com/ayushar15/ProgressPair-mentorshipapp): a shared workspace where mentorship is measured by growth, not meetings (TypeScript)
